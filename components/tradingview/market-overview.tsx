@@ -22,114 +22,114 @@ export function MarketOverview({}) {
           originalName: 'Indices',
           symbols: [
             {
-              name: 'FOREXCOM:SPXUSD',
-              displayName: 'S&P 500 Index'
+              name: 'INDEX:NIFTY',
+              displayName: 'Nifty 50'
             },
             {
-              name: 'FOREXCOM:NSXUSD',
-              displayName: 'US 100 Cash CFD'
+              name: 'INDEX:NIFTYBANK',
+              displayName: 'Nifty Bank'
             },
             {
-              name: 'FOREXCOM:DJI',
-              displayName: 'Dow Jones Index'
+              name: 'INDEX:NIFTYMIDCAP',
+              displayName: 'Nifty Midcap'
             },
             {
-              name: 'INDEX:NKY',
-              displayName: 'Nikkei 225'
+              name: 'BSE:SENSEX',
+              displayName: 'Sensex'
             },
             {
-              name: 'INDEX:DEU40',
-              displayName: 'DAX Index'
+              name: 'NSE:NIFTYIT',
+              displayName: 'Nifty IT'
             },
             {
-              name: 'FOREXCOM:UKXGBP',
-              displayName: 'FTSE 100 Index'
+              name: 'NSE:NIFTYPHARMA',
+              displayName: 'Nifty Pharma'
             }
           ]
         },
         {
-          name: 'Futures',
-          originalName: 'Futures',
+          name: 'Sector Leaders',
+          originalName: 'Sector Leaders',
           symbols: [
             {
-              name: 'CME_MINI:ES1!',
-              displayName: 'S&P 500'
+              name: 'NSE:RELIANCE',
+              displayName: 'Reliance Industries'
             },
             {
-              name: 'CME:6E1!',
-              displayName: 'Euro'
+              name: 'NSE:HDFCBANK',
+              displayName: 'HDFC Bank'
             },
             {
-              name: 'COMEX:GC1!',
-              displayName: 'Gold'
+              name: 'NSE:ICICIBANK',
+              displayName: 'ICICI Bank'
             },
             {
-              name: 'NYMEX:CL1!',
-              displayName: 'WTI Crude Oil'
+              name: 'NSE:TCS',
+              displayName: 'TCS'
             },
             {
-              name: 'NYMEX:NG1!',
-              displayName: 'Gas'
+              name: 'NSE:INFY',
+              displayName: 'Infosys'
             },
             {
-              name: 'CBOT:ZC1!',
-              displayName: 'Corn'
+              name: 'NSE:ITC',
+              displayName: 'ITC'
             }
           ]
         },
         {
-          name: 'Bonds',
-          originalName: 'Bonds',
+          name: 'Midcaps',
+          originalName: 'Midcaps',
           symbols: [
             {
-              name: 'CBOT:ZB1!',
-              displayName: 'T-Bond'
+              name: 'NSE:LT',
+              displayName: 'Larsen & Toubro'
             },
             {
-              name: 'CBOT:UB1!',
-              displayName: 'Ultra T-Bond'
+              name: 'NSE:MARUTI',
+              displayName: 'Maruti Suzuki'
             },
             {
-              name: 'EUREX:FGBL1!',
-              displayName: 'Euro Bund'
+              name: 'NSE:BAJFINANCE',
+              displayName: 'Bajaj Finance'
             },
             {
-              name: 'EUREX:FBTP1!',
-              displayName: 'Euro BTP'
+              name: 'NSE:KOTAKBANK',
+              displayName: 'Kotak Mahindra Bank'
             },
             {
-              name: 'EUREX:FGBM1!',
-              displayName: 'Euro BOBL'
+              name: 'NSE:AXISBANK',
+              displayName: 'Axis Bank'
             }
           ]
         },
         {
-          name: 'Forex',
-          originalName: 'Forex',
+          name: 'Consumption',
+          originalName: 'Consumption',
           symbols: [
             {
-              name: 'FX:EURUSD',
-              displayName: 'EUR to USD'
+              name: 'NSE:TITAN',
+              displayName: 'Titan'
             },
             {
-              name: 'FX:GBPUSD',
-              displayName: 'GBP to USD'
+              name: 'NSE:BHARTIARTL',
+              displayName: 'Bharti Airtel'
             },
             {
-              name: 'FX:USDJPY',
-              displayName: 'USD to JPY'
+              name: 'NSE:ASIANPAINT',
+              displayName: 'Asian Paints'
             },
             {
-              name: 'FX:USDCHF',
-              displayName: 'USD to CHF'
+              name: 'NSE:ULTRACEMCO',
+              displayName: 'UltraTech Cement'
             },
             {
-              name: 'FX:AUDUSD',
-              displayName: 'AUD to USD'
+              name: 'NSE:HINDUNILVR',
+              displayName: 'Hindustan Unilever'
             },
             {
-              name: 'FX:USDCAD',
-              displayName: 'USD to CAD'
+              name: 'NSE:BRITANNIA',
+              displayName: 'Britannia'
             }
           ]
         }

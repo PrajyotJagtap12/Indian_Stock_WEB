@@ -3,10 +3,11 @@
 import { useEffect, useState } from "react"
 import { CommandDialog, CommandEmpty, CommandInput, CommandList } from "@/components/ui/command"
 import {Button} from "@/components/ui/button";
-import {Loader2,  TrendingUp} from "lucide-react";
+import {Loader2} from "lucide-react";
 import Link from "next/link";
 import {searchStocks} from "@/lib/actions/finnhub.actions";
 import {useDebounce} from "@/hooks/useDebounce";
+import { CompanyLogo } from "@/components/CompanyLogo";
 
 export default function SearchCommand({ renderAs = 'button', label = 'Add stock', initialStocks }: SearchCommandProps) {
   const [open, setOpen] = useState(false)
@@ -75,7 +76,9 @@ export default function SearchCommand({ renderAs = 'button', label = 'Add stock'
               <CommandEmpty className="search-list-empty">Loading stocks...</CommandEmpty>
           ) : displayStocks?.length === 0 ? (
               <div className="search-list-indicator">
-                {isSearchMode ? 'No results found' : 'No stocks available'}
+                {isSearchMode
+                  ? 'No results found'
+                  : 'Search is unavailable until Finnhub is configured.'}
               </div>
             ) : (
             <ul>
@@ -90,7 +93,7 @@ export default function SearchCommand({ renderAs = 'button', label = 'Add stock'
                         onClick={handleSelectStock}
                         className="search-item-link"
                     >
-                      <TrendingUp className="h-4 w-4 text-gray-500" />
+                      <CompanyLogo symbol={stock.symbol} size="md" />
                       <div  className="flex-1">
                         <div className="search-item-name">
                           {stock.name}

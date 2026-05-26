@@ -1,11 +1,20 @@
 import Link from "next/link";
 import Image from "next/image";
-import {auth} from "@/lib/better-auth/auth";
+import {getAuth} from "@/lib/better-auth/auth";
 import {headers} from "next/headers";
 import {redirect} from "next/navigation";
+import { getDemoSession } from "@/lib/demo-auth";
 
 const Layout = async ({ children }: { children : React.ReactNode }) => {
-    const session = await auth.api.getSession({ headers: await headers() })
+    let session = null;
+
+    try {
+        const auth = await getAuth();
+        session = await auth.api.getSession({ headers: await headers() });
+    } catch {
+        // Check for demo session as fallback
+        session = await getDemoSession();
+    }
 
     if(session?.user) redirect('/')
 

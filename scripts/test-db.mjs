@@ -1,10 +1,13 @@
-import 'dotenv/config';
+import dotenv from 'dotenv';
 import mongoose from 'mongoose';
+
+dotenv.config({ path: '.env.local' });
+dotenv.config();
 
 async function main() {
   const uri = process.env.MONGODB_URI;
   if (!uri) {
-    console.error('ERROR: MONGODB_URI must be set in .env');
+    console.error('ERROR: MONGODB_URI must be set in .env.local or .env');
     process.exit(1);
   }
 

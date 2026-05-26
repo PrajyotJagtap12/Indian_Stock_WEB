@@ -14,10 +14,10 @@ export function ETFHeatmap({}) {
     script.type = 'text/javascript'
     script.async = true
     script.innerHTML = JSON.stringify({
-      dataSource: 'AllUSEtf',
-      blockSize: 'aum',
+      dataSource: 'NSE',
+      blockSize: 'market_cap_basic',
       blockColor: 'change',
-      grouping: 'asset_class',
+      grouping: 'sector',
       locale: 'en',
       symbolUrl: '',
       colorTheme: 'light',

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bytecode",
-  description: "Track real-time stock prices, get personalized alerts and explore detailed company insights.",
+  title: "Indian Markets",
+  description: "Track real-time Indian stock prices (NSE/BSE), get personalized alerts and explore detailed company insights.",
 };
 
 export default function RootLayout({

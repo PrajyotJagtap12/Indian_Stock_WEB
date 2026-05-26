@@ -1,7 +1,7 @@
 'use server';
 
 import { headers } from 'next/headers';
-import { auth } from '@/lib/better-auth/auth';
+import { getAuth } from '@/lib/better-auth/auth';
 import { connectToDatabase } from '@/database/mongoose';
 import { BrokerConnection } from '@/database/models/broker-connection.model';
 import { encryptSecret, maskSecret } from '@/lib/mcp/crypto';
@@ -23,6 +23,7 @@ type ConnectionListItem = {
 };
 
 const getSessionUserId = async () => {
+  const auth = await getAuth();
   const session = await auth.api.getSession({ headers: await headers() });
   const user = session?.user;
   if (!user) return null;

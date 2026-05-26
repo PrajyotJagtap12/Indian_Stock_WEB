@@ -14,8 +14,8 @@ export function MarketHeatmap({}) {
     script.type = 'text/javascript'
     script.async = true
     script.innerHTML = JSON.stringify({
-      exchanges: [],
-      dataSource: 'SPX500',
+      exchanges: ['NSE', 'BSE'],
+      dataSource: 'NSE',
       grouping: 'sector',
       blockSize: 'market_cap_basic',
       blockColor: 'change',

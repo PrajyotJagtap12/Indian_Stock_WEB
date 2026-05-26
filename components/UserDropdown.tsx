@@ -19,8 +19,9 @@ const UserDropdown = ({ user, initialStocks }: {user: User, initialStocks: Stock
     const router = useRouter();
 
     const handleSignOut = async () => {
-        await signOut();
-        router.push("/sign-in");
+        const result = await signOut();
+        const destination = result?.success ? "/sign-in" : "/sign-in?logout=error";
+        window.location.href = destination;
     }
 
     return (

@@ -34,7 +34,14 @@ const SignUp = () => {
     const onSubmit = async (data: SignUpFormData) => {
         try {
             const result = await signUpWithEmail(data);
-            if(result.success) router.push('/');
+            if(result.success) {
+                router.push('/');
+                return;
+            }
+
+            toast.error('Sign up failed', {
+                description: result.error || 'Unable to create account. Please try again.'
+            });
         } catch (e) {
             console.error(e);
             toast.error('Sign up failed', {
@@ -46,6 +53,12 @@ const SignUp = () => {
     return (
         <>
             <h1 className="form-title">Sign Up & Personalize</h1>
+
+            {process.env.DEMO_MODE === 'true' && (
+                <div className="mb-5 p-3 rounded-md bg-blue-950 border border-blue-800 text-blue-200 text-sm">
+                    <strong>Demo Mode:</strong> Use any email starting with <code>demo@</code> (e.g., demo@example.com) to sign up without a database. Password can be any 8+ characters.
+                </div>
+            )}
 
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
                 <InputField
